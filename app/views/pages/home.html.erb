@@ -1,0 +1,260 @@
+<!-- Hero Section -->
+<section class="bg-gradient-to-br from-blue-50 to-indigo-100 py-20">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-4xl mx-auto">
+      <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
+        Self-Hosted Log Aggregation
+        <span class="text-blue-600">Made Simple</span>
+      </h1>
+      <p class="text-xl text-gray-600 mb-8">
+        Take control of your application logs with LogBeam. Real-time streaming,
+        powerful search, and complete data ownership. No vendor lock-in, no surprise bills.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#get-started" class="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition">
+          Get Started Free
+        </a>
+        <a href="<%= docs_path %>" class="bg-white text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold border-2 border-blue-600 hover:bg-blue-50 transition">
+          View Documentation
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- What is LogBeam? -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-6">What is LogBeam?</h2>
+      <p class="text-xl text-gray-600 text-center mb-12">
+        LogBeam is an installable log aggregation platform that you run on your own infrastructure.
+        It provides real-time log streaming, powerful search capabilities, and complete control over your data.
+      </p>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <h3 class="text-2xl font-bold mb-4">✓ Simple Setup</h3>
+          <p class="text-gray-600">
+            Get running in minutes with Docker. No complex configuration or external dependencies required.
+          </p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <h3 class="text-2xl font-bold mb-4">✓ Complete Control</h3>
+          <p class="text-gray-600">
+            Your logs stay on your infrastructure. Perfect for compliance and security requirements.
+          </p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <h3 class="text-2xl font-bold mb-4">✓ Real-Time Streaming</h3>
+          <p class="text-gray-600">
+            Watch logs arrive in real-time with our WebSocket-based streaming interface.
+          </p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <h3 class="text-2xl font-bold mb-4">✓ Cost Predictable</h3>
+          <p class="text-gray-600">
+            No per-log pricing surprises. Pay for your hosting infrastructure, not log volume.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Platform Support -->
+<section class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">Works With Your Stack</h2>
+      <p class="text-xl text-gray-600 mb-12">
+        Official SDKs for popular languages and frameworks, with more coming soon.
+      </p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <div class="text-3xl mb-2">💎</div>
+          <div class="font-semibold">Ruby/Rails</div>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <div class="text-3xl mb-2">🐍</div>
+          <div class="font-semibold">Python</div>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <div class="text-3xl mb-2">🟨</div>
+          <div class="font-semibold">JavaScript</div>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <div class="text-3xl mb-2">🐹</div>
+          <div class="font-semibold">Go</div>
+        </div>
+      </div>
+      <div class="mt-8">
+        <%= link_to "View All Platforms →", platforms_path, class: "text-blue-600 font-semibold hover:underline" %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">Simple, Predictable Pricing</h2>
+      <p class="text-xl text-gray-600 mb-12">
+        Pay once, use forever. No recurring fees.
+      </p>
+      <div class="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-lg p-12">
+        <div class="bg-white rounded-lg shadow-lg p-8 max-w-md mx-auto">
+          <div class="text-sm text-blue-600 font-bold mb-2">🎉 EARLY BIRD PRICING</div>
+          <div class="text-6xl font-bold text-gray-900 mb-2">€199</div>
+          <div class="text-gray-600 mb-1">one-time payment</div>
+          <div class="text-sm text-gray-500 mb-6">plus applicable taxes</div>
+          <ul class="text-left space-y-2 mb-6 text-gray-700">
+            <li class="flex items-center">
+              <svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              Lifetime license
+            </li>
+            <li class="flex items-center">
+              <svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              Unlimited applications
+            </li>
+            <li class="flex items-center">
+              <svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              Unlimited log volume
+            </li>
+            <li class="flex items-center">
+              <svg class="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              All future updates
+            </li>
+          </ul>
+          <%= link_to "View Full Pricing Details →", pricing_path, class: "block w-full bg-blue-600 text-white text-center px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition" %>
+        </div>
+        <p class="text-gray-600 mt-6">
+          💡 Regular price will be €499. Lock in the early bird price today!
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-12">How It Works</h2>
+      <div class="space-y-8">
+        <div class="flex gap-6 items-start">
+          <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">1</div>
+          <div>
+            <h3 class="text-2xl font-bold mb-2">Deploy LogBeam</h3>
+            <p class="text-gray-600">Run LogBeam on your infrastructure using Docker or your preferred deployment method.</p>
+          </div>
+        </div>
+        <div class="flex gap-6 items-start">
+          <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">2</div>
+          <div>
+            <h3 class="text-2xl font-bold mb-2">Create Application</h3>
+            <p class="text-gray-600">Set up your application in LogBeam and generate an API key.</p>
+          </div>
+        </div>
+        <div class="flex gap-6 items-start">
+          <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">3</div>
+          <div>
+            <h3 class="text-2xl font-bold mb-2">Install SDK</h3>
+            <p class="text-gray-600">Add our SDK to your application and configure it with your API key.</p>
+          </div>
+        </div>
+        <div class="flex gap-6 items-start">
+          <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">4</div>
+          <div>
+            <h3 class="text-2xl font-bold mb-2">Start Logging</h3>
+            <p class="text-gray-600">Your logs begin flowing into LogBeam automatically. Watch them in real-time!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Use Cases -->
+<section class="py-20 bg-gray-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-12">Perfect For</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <h3 class="text-xl font-bold mb-3">🏢 Regulated Industries</h3>
+          <p class="text-gray-600">Keep sensitive logs on-premises for compliance with GDPR, HIPAA, and other regulations.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <h3 class="text-xl font-bold mb-3">🚀 Startups</h3>
+          <p class="text-gray-600">Predictable costs without worrying about log volume as you scale.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <h3 class="text-xl font-bold mb-3">🔒 Privacy-First Teams</h3>
+          <p class="text-gray-600">Complete control over your data without third-party access.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <h3 class="text-xl font-bold mb-3">🛠️ Development Teams</h3>
+          <p class="text-gray-600">Self-host staging and development log aggregation without extra costs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+      <div class="space-y-6">
+        <details class="bg-gray-50 p-6 rounded-lg">
+          <summary class="font-bold cursor-pointer">What are the system requirements?</summary>
+          <p class="mt-4 text-gray-600">LogBeam runs efficiently on modest hardware. Minimum: 1GB RAM, 1 CPU core. Recommended: 2GB RAM, 2 CPU cores for production use.</p>
+        </details>
+        <details class="bg-gray-50 p-6 rounded-lg">
+          <summary class="font-bold cursor-pointer">Can I track multiple applications?</summary>
+          <p class="mt-4 text-gray-600">Yes! LogBeam supports unlimited applications with separate API keys and isolated log streams.</p>
+        </details>
+        <details class="bg-gray-50 p-6 rounded-lg">
+          <summary class="font-bold cursor-pointer">Is Sentry compatibility supported?</summary>
+          <p class="mt-4 text-gray-600">Yes, LogBeam supports Sentry's SDK format, making migration from Sentry seamless without changing your application code.</p>
+        </details>
+        <details class="bg-gray-50 p-6 rounded-lg">
+          <summary class="font-bold cursor-pointer">How is data stored?</summary>
+          <p class="mt-4 text-gray-600">LogBeam uses SQLite for simple, reliable storage. All logs are stored locally on your infrastructure.</p>
+        </details>
+        <details class="bg-gray-50 p-6 rounded-lg">
+          <summary class="font-bold cursor-pointer">What about retention and archiving?</summary>
+          <p class="mt-4 text-gray-600">LogBeam includes automatic log retention policies and archiving to manage storage efficiently.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="get-started" class="py-20 bg-gradient-to-br from-blue-600 to-indigo-700 text-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-4xl font-bold mb-6">Ready to Take Control of Your Logs?</h2>
+    <p class="text-xl mb-8 max-w-2xl mx-auto">
+      Get started with LogBeam today. Deploy on your infrastructure in minutes.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="<%= docs_path %>" class="bg-white text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition">
+        Read Documentation
+      </a>
+      <a href="https://github.com/logbeam" class="bg-blue-700 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-800 transition">
+        View on GitHub
+      </a>
+    </div>
+  </div>
+</section>

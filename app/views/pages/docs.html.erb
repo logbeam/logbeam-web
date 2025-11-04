@@ -1,0 +1,36 @@
+<section class="bg-white py-12">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
+    <h1 class="text-5xl font-bold mb-6">Documentation</h1>
+    
+    <p class="text-xl text-gray-600 mb-12">
+      Get started with LogBeam in minutes.
+    </p>
+
+    <div class="space-y-8">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Quick Start</h2>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <h3 class="font-bold mb-2">1. Deploy LogBeam</h3>
+          <pre class="bg-gray-800 text-white p-4 rounded overflow-x-auto mb-4"><code>docker run -p 3000:3000 logbeam/logbeam</code></pre>
+
+          <h3 class="font-bold mb-2">2. Install SDK</h3>
+          <pre class="bg-gray-800 text-white p-4 rounded overflow-x-auto mb-4"><code>gem install logbeam</code></pre>
+
+          <h3 class="font-bold mb-2">3. Configure</h3>
+          <pre class="bg-gray-800 text-white p-4 rounded overflow-x-auto"><code>LogBeam.configure do |config|
+  config.api_key = ENV['LOGBEAM_API_KEY']
+  config.endpoint = 'https://your-logbeam.com'
+end</code></pre>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Resources</h2>
+        <ul class="space-y-2">
+          <li><a href="https://github.com/logbeam" class="text-blue-600 hover:underline">GitHub Repository</a></li>
+          <li><a href="<%= blog_path %>" class="text-blue-600 hover:underline">Blog & Tutorials</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

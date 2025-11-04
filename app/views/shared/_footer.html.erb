@@ -1,0 +1,47 @@
+<footer class="bg-gray-900 text-gray-300 mt-20">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Company -->
+      <div>
+        <h3 class="text-white font-bold text-lg mb-4">LogBeam</h3>
+        <p class="text-sm text-gray-400">
+          Self-hosted, real-time log aggregation platform for modern applications.
+        </p>
+      </div>
+
+      <!-- Product -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Product</h4>
+        <ul class="space-y-2">
+          <li><%= link_to "Why LogBeam", why_path, class: "text-sm hover:text-white transition" %></li>
+          <li><%= link_to "Platforms", platforms_path, class: "text-sm hover:text-white transition" %></li>
+          <li><%= link_to "Pricing", pricing_path, class: "text-sm hover:text-white transition" %></li>
+          <li><%= link_to "Changelog", changelog_path, class: "text-sm hover:text-white transition" %></li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Resources</h4>
+        <ul class="space-y-2">
+          <li><%= link_to "Documentation", docs_path, class: "text-sm hover:text-white transition" %></li>
+          <li><%= link_to "Blog", blog_path, class: "text-sm hover:text-white transition" %></li>
+          <li><a href="https://github.com/logbeam" class="text-sm hover:text-white transition">GitHub</a></li>
+        </ul>
+      </div>
+
+      <!-- Connect -->
+      <div>
+        <h4 class="text-white font-semibold mb-4">Connect</h4>
+        <ul class="space-y-2">
+          <li><a href="mailto:hello@logbeam.io" class="text-sm hover:text-white transition">Contact Us</a></li>
+          <li><a href="https://twitter.com/logbeam" class="text-sm hover:text-white transition">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
+      <p>&copy; <%= Time.current.year %> LogBeam. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,33 @@
+<section class="bg-white py-12">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-5xl font-bold text-gray-900 mb-4">Blog</h1>
+      <p class="text-xl text-gray-600 mb-12">
+        Updates, tutorials, and insights about LogBeam and log aggregation.
+      </p>
+
+      <% if @posts.any? %>
+        <div class="space-y-8">
+          <% @posts.each do |post| %>
+            <article class="border-b border-gray-200 pb-8">
+              <h2 class="text-3xl font-bold mb-2">
+                <%= link_to post.title, blog_post_path(post.slug), class: "text-gray-900 hover:text-blue-600 transition" %>
+              </h2>
+              <div class="text-sm text-gray-500 mb-4">
+                <%= post.formatted_date %> • <%= post.author %>
+              </div>
+              <p class="text-gray-600 mb-4">
+                <%= post.excerpt %>
+              </p>
+              <%= link_to "Read more →", blog_post_path(post.slug), class: "text-blue-600 font-semibold hover:underline" %>
+            </article>
+          <% end %>
+        </div>
+      <% else %>
+        <div class="text-center py-12">
+          <p class="text-gray-600">No blog posts yet. Check back soon!</p>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
