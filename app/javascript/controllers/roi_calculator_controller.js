@@ -17,19 +17,19 @@ export default class extends Controller {
   }
 
   calculate() {
-    // Get millions per day from slider (1-1000 range)
-    const millionsPerDay = parseInt(this.sliderTarget.value)
+    // Custom scale: 100K, 250K, 500K, 1M, 2M, 3M, 4M, 5M, 6M, 7M, 8M, 9M, 10M
+    const scale = [0.1, 0.25, 0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    const sliderIndex = parseInt(this.sliderTarget.value)
+    const millionsPerDay = scale[sliderIndex]
 
     // Calculate actual messages per day
     const messagesPerDay = millionsPerDay * 1000000
 
     // Update volume display
-    if (millionsPerDay < 10) {
-      this.volumeTarget.textContent = `${millionsPerDay}M/day`
-    } else if (millionsPerDay < 1000) {
-      this.volumeTarget.textContent = `${millionsPerDay}M/day`
+    if (millionsPerDay < 1) {
+      this.volumeTarget.textContent = `${Math.round(millionsPerDay * 1000)}K/day`
     } else {
-      this.volumeTarget.textContent = `${(millionsPerDay / 1000).toFixed(1)}B/day`
+      this.volumeTarget.textContent = `${millionsPerDay}M/day`
     }
 
     // Papertrail calculation

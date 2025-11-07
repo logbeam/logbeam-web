@@ -144,18 +144,18 @@
           </label>
           <input
             type="range"
-            min="1"
-            max="1000"
-            value="1"
+            min="0"
+            max="12"
+            value="3"
             step="1"
             class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer"
             data-roi-calculator-target="slider"
             data-action="input->roi-calculator#calculate"
           >
           <div class="flex justify-between text-sm text-gray-600 mt-2">
-            <span>1M/day<br><span class="text-xs">(Small app)</span></span>
+            <span>100K/day<br><span class="text-xs">(Very small)</span></span>
             <span class="font-bold text-lg" data-roi-calculator-target="volume">1M/day</span>
-            <span>1B/day<br><span class="text-xs">(Large app)</span></span>
+            <span>10M/day<br><span class="text-xs">(Large app)</span></span>
           </div>
           <p class="text-sm text-gray-500 mt-2">
             Average log line length: ~350 characters (based on typical Rails application logs)
